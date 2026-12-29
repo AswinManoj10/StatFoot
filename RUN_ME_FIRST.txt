@@ -1,0 +1,17 @@
+STATFOOT - QUICK START (Windows)
+================================
+1. Extract this zip, open the folder in VS Code (File > Open Folder).
+2. Double-click  setup.bat   (installs packages + downloads the pitch model; re-run it if something fails).
+3. Put the player and ball models in the  data  folder, named exactly:
+        football-player-detection.pt
+        football-ball-detection.pt
+        football-pitch-detection.pt   (setup.bat downloads this one)
+   Player + ball models: train them with  StatFoot_Train_Colab.ipynb  (Google Colab, free GPU).
+4. Double-click  start.bat   then open  http://127.0.0.1:8000  in Chrome or Edge (not the VS Code browser).
+5. Choose EXPRESS, upload a wide-angle football clip, wait for it to finish.
+   Run your demo clip BEFORE class - it is saved under "Saved analyses" and opens instantly.
+6. Report numbers:  python scripts\evaluate.py     Team accuracy:  python scripts\eval_teams.py labels
+Read  StatFoot_Presentation_Guide.md  for your talk and  StatFoot_Project_Brief.md  for the full project description.
+
+HONEST NOTE: the code is tested on synthetic data only. Without the player + ball models, goalkeepers,
+ball, possession and passes will not work. Nothing here is 100% accurate - report what you measure.

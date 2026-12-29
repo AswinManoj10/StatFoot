@@ -1,0 +1,4 @@
+Put the three football models here:
+  football-player-detection.pt
+  football-ball-detection.pt
+  football-pitch-detection.pt
